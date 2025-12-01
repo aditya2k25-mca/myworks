@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChocoDelight - Premium Indian Chocolates</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🍫 ChocoDelight</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Our Chocolates</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Indulge in India's Finest Chocolates</h1>
+      <p>Handcrafted with love and the richest cocoa blends from around the world.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products">
+    <h2>Our Best Sellers</h2>
+    <div class="product-container">
+
+      <!-- Dark Chocolate -->
+      <div class="product-card" data-name="Dark Chocolate" data-price="199">
+        <img src="images/dark.jpg" alt="Dark Chocolate">
+        <h3>Dark Chocolate</h3>
+        <p>Rich and intense 70% cocoa flavor.</p>
+        <p class="price">₹199</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Milk Chocolate -->
+      <div class="product-card" data-name="Milk Chocolate" data-price="149">
+        <img src="images/milk.jpg" alt="Milk Chocolate">
+        <h3>Milk Chocolate</h3>
+        <p>Smooth and creamy melt-in-your-mouth goodness.</p>
+        <p class="price">₹149</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Hazelnut Truffles -->
+      <div class="product-card" data-name="Hazelnut Truffles" data-price="249">
+        <img src="images/truffle.jpg" alt="Hazelnut Truffles">
+        <h3>Hazelnut Truffles</h3>
+        <p>Luxurious blend of nuts and cocoa perfection.</p>
+        <p class="price">₹249</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- White Chocolate -->
+      <div class="product-card" data-name="White Chocolate Bar" data-price="129">
+        <img src="images/white.jpg" alt="White Chocolate">
+        <h3>White Chocolate</h3>
+        <p>Sweet and creamy indulgence in every bite.</p>
+        <p class="price">₹129</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section id="cart" class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3 id="cart-total">Total: ₹0</h3>
+
+    <div class="payment-section">
+      <h3>Select Payment Method</h3>
+      <label><input type="radio" name="payment" value="UPI"> UPI (PhonePe / Google Pay)</label><br>
+      <label><input type="radio" name="payment" value="Card"> Credit/Debit Card</label><br>
+      <label><input type="radio" name="payment" value="COD"> Cash on Delivery</label>
+    </div>
+
+    <button id="download-pdf" class="btn">Download Bill as PDF</button>
+    <button id="pay-now" class="btn">Pay Now</button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>At ChocoDelight, we believe chocolate is not just a dessert — it’s a love story in every bite. We use high-quality cocoa, natural ingredients, and zero preservatives to craft chocolates that melt hearts and taste buds alike.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ChocoDelight. All Rights Reserved.</p>
+  </footer>
+
+  <!-- jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
